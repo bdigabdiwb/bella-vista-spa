@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bella Vista Oasis Spa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================================================================ -->
+<!--                        CUSTOMER WEBSITE                          -->
+<!-- ================================================================ -->
+<div id="website">
+
+  <!-- ---------- TOP MENU ---------- -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand">
+        <!-- LOGO BOX: replace <img src="images/logo.png" data-b="images/logo" alt="Bella Vista Oasis Spa" onerror="var e=['.png','.jpg','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.outerHTML='<span class=logo-ph>LOGO</span>'}"> with <img src="logo.png" alt="Logo">
+             Clicking it always goes back to the Home page. -->
+        <a href="#home" class="logo-slot" title="Back to home"><img src="images/logo.png" data-b="images/logo" alt="Bella Vista Oasis Spa" onerror="var e=['.png','.jpg','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.outerHTML='<span class=logo-ph>LOGO</span>'}"></a>
+        <div class="brand-name">BELLA VISTA OASIS<small>WELLNESS SPA</small></div>
+      </div>
+
+      <nav class="menu" id="menu">
+        <a href="#home" data-page="home" data-i18n="nav_home">Home</a>
+        <a href="#about" data-page="about" data-i18n="nav_about">About</a>
+        <a href="#services" data-page="services" data-i18n="nav_services">Services</a>
+        <a href="#gallery" data-page="gallery" data-i18n="nav_gallery">Gallery</a>
+        <a href="#visit" data-page="visit" data-i18n="nav_visit">Visit</a>
+        <a href="#book" data-page="book" class="btn solid book-link" data-i18n="nav_book">Book Now</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="acct-btn" id="accountBtn">Login / Register</button>
+        <!-- LANGUAGE SWITCH: English / Filipino -->
+        <div class="lang" id="langSwitch">
+          <button type="button" data-lang="en" class="on">EN</button>
+          <button type="button" data-lang="fil">FIL</button>
+        </div>
+        <button class="burger" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ---------- THE PAGES (only one has the class "active") ---------- -->
+  <main class="pages">
+
+    <!-- PAGE 1: HOME -->
+    <section class="page active" id="page-home">
+      <div class="wrap hero">
+        <div>
+          <div class="eyebrow" data-i18n="h_eyebrow">Holistic wellness · Since 2021</div>
+          <h1 data-i18n="h_title">Rest, <em>re-engineered</em> for body &amp; mind.</h1>
+          <p data-i18n="h_p">A peaceful sanctuary of premium massage, therapeutic treatments and private lounges — designed to melt away stress and restore you completely.</p>
+          <div class="cta">
+            <a href="#book" class="btn solid" data-i18n="h_cta1">Book an Appointment</a>
+            <a href="#services" class="btn brown" data-i18n="h_cta2">Explore Services</a>
+          </div>
+          <div class="chips">
+            <span class="chip" data-i18n="h_chip1">Open daily <b>1:00 PM – 9:00 PM</b></span>
+            <span class="chip" data-i18n="h_chip2"><b>7</b> private rooms</span>
+            <span class="chip" data-i18n="h_chip3">From <b>₱800</b> / hour</span>
+          </div>
+        </div>
+        <div class="holo">
+          <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <div class="core">
+            <strong>1PM–9PM</strong>
+            <span data-i18n="h_open">Open · Mon – Sun</span>
+            <small data-i18n="h_tag">◆ RELAX ◆ RESTORE ◆</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: ABOUT US + COMPANY HISTORY -->
+    <section class="page" id="page-about">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="a_eyebrow">About us</div>
+        <h2 class="title" data-i18n="a_title">A sanctuary <span>surrounded by nature</span></h2>
+        <div class="about-grid">
+          <div class="glass card">
+            <h3 data-i18n="a_story">OUR STORY</h3>
+            <p data-i18n="a_story_p">Bella Vista Oasis Spa is a peaceful sanctuary dedicated to holistic wellness, physical rejuvenation, and deep relaxation. Surrounded by nature and soothing aesthetics, it offers premium massage therapies, therapeutic treatments, and private lounge experiences designed to melt away stress and restore body and mind.</p>
+            <div class="stats">
+              <div class="stat"><b>2021</b><span data-i18n="a_s1">Established</span></div>
+              <div class="stat"><b>7</b><span data-i18n="a_s2">Private rooms</span></div>
+              <div class="stat"><b>365</b><span data-i18n="a_s3">Days open</span></div>
+            </div>
+          </div>
+          <div class="glass card">
+            <h3 data-i18n="a_hist">COMPANY HISTORY</h3>
+            <div class="timeline">
+              <div class="tl"><b>2021</b><p data-i18n="a_p1">Founded as a vital extension of the Bella Vista estate, created to give guests an unmatched healing touch.</p></div>
+              <div class="tl"><b data-i18n="a_b2">GROWTH</b><p data-i18n="a_p2">High demand for our therapeutic sessions and calming environment turned the spa into a destination of its own.</p></div>
+              <div class="tl"><b data-i18n="a_b3">TODAY</b><p data-i18n="a_p3">A premier standalone wellness center trusted by local residents and tourists seeking professional relaxation therapies.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: SERVICES (the cards are created by script.js from the SERVICE table) -->
+    <section class="page" id="page-services">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="s_eyebrow">Service inventory</div>
+        <h2 class="title" data-i18n="s_title">Choose your <span>experience</span></h2>
+        <p class="lead" data-i18n="s_lead">Every session includes a mandatory 30-minute cleaning &amp; sanitization of your room before the next guest.</p>
+        <div class="svc-grid" id="serviceCards"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: GALLERY -->
+    <section class="page" id="page-gallery">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="g_eyebrow">Gallery</div>
+        <h2 class="title" data-i18n="g_title">Rooms &amp; <span>treatments</span></h2>
+        <!-- Put your photos in an "images" folder using these file names. If a photo is missing, the green color box shows instead. -->
+        <div class="gallery">
+          <div class="tile g1"><img src="images/family-lounge.jpg" data-b="images/family-lounge" alt="Family spa lounge" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g1t">FAMILY SPA LOUNGE</b><small>FL-1 · FL-2</small></span></div>
+          <div class="tile g2"><img src="images/couples-suite.jpg" data-b="images/couples-suite" alt="Couples suite" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g2t">COUPLES SUITE</b><small>CS-1 · CS-2</small></span></div>
+          <div class="tile g3"><img src="images/single-room.jpg" data-b="images/single-room" alt="Single massage room" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g3t">SINGLE ROOM</b><small>SR-1 · SR-2 · SR-3</small></span></div>
+          <div class="tile g4"><img src="images/massage.jpg" data-b="images/massage" alt="Swedish and deep-tissue massage" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g4t">SWEDISH &amp; DEEP-TISSUE MASSAGE</b><small data-i18n="g4s">THERAPEUTIC TREATMENT</small></span></div>
+          <div class="tile g5"><img src="images/herbal-tea.jpg" data-b="images/herbal-tea" alt="Herbal tea ritual" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g5t">HERBAL TEA RITUAL</b><small data-i18n="g5s">COUPLES SUITE</small></span></div>
+          <div class="tile g6"><img src="images/garden.jpg" data-b="images/garden" alt="Quiet garden" loading="lazy" onerror="var e=['.jpg','.png','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.remove()}"><span><b data-i18n="g6t">QUIET GARDEN</b><small>BELLA VISTA ESTATE</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: VISIT -->
+    <section class="page" id="page-visit">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="v_eyebrow">Plan your visit</div>
+        <h2 class="title" data-i18n="v_title">Hours &amp; <span>house rules</span></h2>
+        <div class="visit-grid">
+          <div class="glass card">
+            <h3 data-i18n="v_open">OPEN DAILY</h3>
+            <div class="hours-big">1:00 PM – 9:00 PM</div>
+            <p class="small-top" data-i18n="v_open_p">Monday to Sunday. Sessions run in 1-hour or 1.5-hour blocks, with a 30-minute cleaning gap after each one.</p>
+          </div>
+          <div class="glass card">
+            <h3 data-i18n="v_arr">ARRIVAL &amp; CANCELLATION</h3>
+            <p data-i18n="v_arr_p">Arrive 15 minutes early — late arrivals get a shortened session. Cancel or reschedule 6+ hours ahead; late cancellations forfeit any downpayment.</p>
+          </div>
+          <div class="glass card">
+            <h3 data-i18n="v_quiet">QUIET ENVIRONMENT</h3>
+            <p data-i18n="v_quiet_p">Absolute silence and low volume are kept within the premises to preserve the peaceful ambiance.</p>
+          </div>
+        </div>
+        <div class="center-actions top-gap"><a href="#book" class="btn solid" data-i18n="v_book">Book Now</a></div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: BOOK NOW (a 6-step wizard, one step on screen at a time) -->
+    <section class="page" id="page-book">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="b_eyebrow">Online appointment booking</div>
+        <h2 class="title" data-i18n="b_title">Reserve your <span>session</span></h2>
+
+        <!-- shown only when the customer is NOT logged in (filled by script.js) -->
+        <div class="glass notice" id="bookingNotice" style="display:none"></div>
+
+        <div class="book-grid">
+
+          <!-- LEFT: the wizard -->
+          <div class="glass wizard">
+            <ol class="progress" id="progress"></ol>
+
+            <div class="step-area">
+
+              <!-- Step 1 -->
+              <div class="step active" id="step-1">
+                <h3 data-i18n="w1">1 · Choose your service</h3>
+                <div class="opts" id="serviceChoices"></div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="step" id="step-2">
+                <h3 data-i18n="w2">2 · Pick date, guests &amp; time</h3>
+                <div class="row">
+                  <div class="field">
+                    <label for="date" data-i18n="w2_date">Appointment date</label>
+                    <input type="date" id="date">
+                  </div>
+                  <div class="field">
+                    <label data-i18n="w2_guests">Number of guests</label>
+                    <div class="stepper">
+                      <button type="button" id="guestMinus">−</button>
+                      <output id="guestCount">1</output>
+                      <button type="button" id="guestPlus">+</button>
+                      <span class="hint" id="guestHint"></span>
+                    </div>
+                  </div>
+                </div>
+                <label class="mini-label" data-i18n="w2_time">Time slot (1:00 PM – 9:00 PM)</label>
+                <div class="slots" id="timeSlots"></div>
+                <div class="hint" id="slotMessage"></div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="step" id="step-3">
+                <h3 data-i18n="w3">3 · Select an available room</h3>
+                <p class="hint" id="roomIntro"></p>
+                <div class="room-cards" id="roomCards"></div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="step" id="step-4">
+                <h3 data-i18n="w4">4 · Health declaration</h3>
+                <p class="hint" data-i18n="w4_hint">Please tell us about any medical condition, injury or pregnancy.</p>
+                <div class="checks" id="healthList">
+                  <label class="check"><input type="checkbox" value="Pregnancy"> <span data-i18n="hv1">Pregnancy</span></label>
+                  <label class="check"><input type="checkbox" value="Recent injury / surgery"> <span data-i18n="hv2">Recent injury / surgery</span></label>
+                  <label class="check"><input type="checkbox" value="Heart / blood pressure condition"> <span data-i18n="hv3">Heart / blood pressure</span></label>
+                  <label class="check"><input type="checkbox" value="Skin condition / allergies"> <span data-i18n="hv4">Skin condition / allergies</span></label>
+                  <label class="check"><input type="checkbox" value="Other medical condition"> <span data-i18n="hv5">Other medical condition</span></label>
+                  <label class="check"><input type="checkbox" value="None to declare" id="healthNone"> <span data-i18n="hv6">None to declare</span></label>
+                </div>
+                <div class="field notes-field">
+                  <label for="healthNotes" data-i18n="w4_notes">Notes for your therapist (optional)</label>
+                  <textarea id="healthNotes" maxlength="300" placeholder="Areas to avoid, pressure preference, allergies…" data-i18n-ph="ph_notes"></textarea>
+                </div>
+              </div>
+
+              <!-- Step 5 -->
+              <div class="step" id="step-5">
+                <h3 data-i18n="w5">5 · Your details &amp; guest names</h3>
+                <div class="cols3">
+                  <div class="field"><label for="name" data-i18n="w5_name">Full name</label><input type="text" id="name" maxlength="60" autocomplete="name" placeholder="Juan Dela Cruz"></div>
+                  <div class="field"><label for="phone" data-i18n="w5_phone">Mobile number</label><input type="tel" id="phone" maxlength="16" inputmode="tel" autocomplete="tel" placeholder="09XX XXX XXXX"></div>
+                  <div class="field"><label for="email">Email</label><input type="email" id="email" maxlength="100" autocomplete="email" placeholder="you@email.com"></div>
+                </div>
+                <label class="mini-label" data-i18n="w5_guests">Guest names (one box per guest)</label>
+                <div class="guest-grid" id="guestNames"></div>
+              </div>
+
+              <!-- Step 6 -->
+              <div class="step" id="step-6">
+                <h3 data-i18n="w6">6 · Review your appointment</h3>
+                <div id="reviewList"></div>
+                <p class="hint" data-i18n="w6_hint">Next, you will be asked to accept the Terms &amp; Conditions.</p>
+              </div>
+
+            </div>
+
+            <div class="err" id="stepError"></div>
+            <div class="step-buttons">
+              <button class="btn brown" id="stepBack" data-i18n="back">← Back</button>
+              <button class="btn solid" id="stepNext">Next →</button>
+            </div>
+          </div>
+
+          <!-- RIGHT: live summary -->
+          <aside class="glass summary">
+            <h3 data-i18n="sum_title">◆ BOOKING SUMMARY</h3>
+            <div id="summaryList"></div>
+            <div class="total"><span data-i18n="sum_total">TOTAL</span><b id="totalPrice">₱0</b></div>
+            <p class="hint" data-i18n="sum_hint">Cancel or reschedule at least 6 hours before your appointment.</p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Small bar at the bottom (has the link to the admin page) -->
+  <footer class="site-foot">
+    <span>© 2026 Bella Vista Oasis Spa</span>
+    <a href="#admin" class="staff-link" data-i18n="foot_staff">Staff / Admin Login</a>
+  </footer>
+
+  <!-- POP-UP: Terms and Conditions -->
+  <div class="modal" id="termsModal">
+    <div class="box">
+      <h2 data-i18n="t_title">Terms &amp; Conditions</h2>
+      <p class="hint" data-i18n="t_hint">Please read and accept before final checkout.</p>
+      <ul class="terms">
+        <li><b data-i18n="t1b">1 · ARRIVAL &amp; GRACE PERIOD</b><span data-i18n="t1s">Arrive at least 15 minutes before your scheduled time. Late arrivals will have a shortened session to keep later bookings on schedule.</span></li>
+        <li><b data-i18n="t2b">2 · CANCELLATION POLICY</b><span data-i18n="t2s">Cancel or reschedule at least 6 hours before the appointment. Late cancellations forfeit any downpayment made.</span></li>
+        <li><b data-i18n="t3b">3 · HEALTH DECLARATION</b><span data-i18n="t3s">You have disclosed any medical conditions, injuries or pregnancy in this booking.</span></li>
+        <li><b data-i18n="t4b">4 · QUIET ENVIRONMENT</b><span data-i18n="t4s">Absolute silence and low volume must be maintained within the spa premises.</span></li>
+      </ul>
+      <label class="check"><input type="checkbox" id="agree"> <span data-i18n="t_agree">I have read and agree to the Terms &amp; Conditions.</span></label>
+      <div class="actions">
+        <button class="btn solid" id="confirmBtn" disabled data-i18n="t_confirm">Confirm Booking</button>
+        <button class="btn brown" id="termsClose" data-i18n="t_back">Go back</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- POP-UP: customer account (login / register / my appointments) - filled by script.js -->
+  <div class="modal" id="accountModal">
+    <div class="box" id="accountBody"></div>
+  </div>
+
+  <!-- POP-UP: Booking confirmed -->
+  <div class="modal" id="doneModal">
+    <div class="box center">
+      <div class="ok-mark">✓</div>
+      <h2 data-i18n="d_title">Appointment Confirmed</h2>
+      <div class="ref" id="doneRef"></div>
+      <div id="doneInfo" class="left-text"></div>
+      <div class="actions center-actions">
+        <a href="#home" class="btn solid" id="doneHome" data-i18n="d_home">Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<!-- ============ END OF CUSTOMER WEBSITE ============ -->
+
+<!-- ================================================================ -->
+<!--                  ADMIN PAGE (staff only)                         -->
+<!-- ================================================================ -->
+<div id="adminPage" style="display:none">
+
+  <!-- LOGIN SCREEN -->
+  <div class="login-page" id="loginPage">
+    <form class="glass login-box" id="loginForm">
+      <a href="#home" class="logo-slot" title="Back to home"><img src="images/logo.png" data-b="images/logo" alt="Bella Vista Oasis Spa" onerror="var e=['.png','.jpg','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.outerHTML='<span class=logo-ph>LOGO</span>'}"></a>
+      <h1>STAFF ACCESS</h1>
+      <div class="sub">Manager</div>
+
+      <div class="field"><label for="username">Username or email</label><input type="text" id="username" required></div>
+      <div class="field"><label for="password">Password</label><input type="password" id="password" required></div>
+
+      <button class="btn solid" type="submit">Sign In</button>
+      <div class="err" id="loginError"></div>
+
+      <div class="demo">
+        Practice account (from the USER table):<br>
+        <b>admin</b> / <b>bella2026</b> &nbsp;(manager)
+      </div>
+      <a class="back" href="#home">← Back to website</a>
+    </form>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dash" id="dashboard">
+
+    <aside class="side">
+      <div class="brand">
+        <a href="#home" class="logo-slot" title="Back to home"><img src="images/logo.png" data-b="images/logo" alt="Bella Vista Oasis Spa" onerror="var e=['.png','.jpg','.jpeg','.webp'],i=+(this.dataset.t||0)+1;if(i<e.length){this.dataset.t=i;this.src=this.dataset.b+e[i]}else{this.outerHTML='<span class=logo-ph>LOGO</span>'}"></a>
+        <div class="brand-name">BELLA VISTA<small>ADMIN</small></div>
+      </div>
+
+      <button class="tab on" data-view="calendar">▦ &nbsp;Schedule</button>
+      <button class="tab" data-view="therapists">☰ &nbsp;Therapists</button>
+      <button class="tab" data-view="reports">◔ &nbsp;Daily Reports</button>
+
+      <div class="grow"></div>
+      <div class="mini" id="whoAmI"></div>
+      <div class="mini" id="clock"></div>
+      <button class="tab" id="logoutBtn">⏻ &nbsp;Log out</button>
+    </aside>
+
+    <main class="main">
+      <div class="top">
+        <h2 id="pageTitle">Appointment Schedule</h2>
+        <div class="tools" id="dateTools">
+          <button class="sbtn" id="prevDay">◀</button>
+          <input type="date" id="pickDate">
+          <button class="sbtn" id="nextDay">▶</button>
+          <button class="sbtn" id="todayBtn">Today</button>
+          <button class="sbtn" id="sampleBtn">+ Sample data</button>
+        </div>
+      </div>
+
+      <!-- A: Schedule -->
+      <section class="view on" id="view-calendar">
+        <div class="glass cal">
+          <div class="cal-inner" id="calendarBox"></div>
+          <div class="legend">
+            <span><i class="l-booked"></i>Booked</span>
+            <span><i class="l-active"></i>Active session</span>
+            <span><i class="l-clean"></i>Cleaning (30 min)</span>
+            <span><i class="l-done"></i>Completed</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- B: Therapists -->
+      <section class="view" id="view-therapists">
+        <div class="glass panel scroll" style="margin-bottom:20px">
+          <div class="panel-t">◆ THERAPIST ROSTER (DUTY STATUS)</div>
+          <div id="rosterBox"></div>
+        </div>
+        <div class="glass panel scroll">
+          <div class="panel-t">◆ ASSIGN THERAPISTS TO ROOMS (APPOINTMENT_THERAPIST)</div>
+          <div id="assignTable"></div>
+        </div>
+        <div class="glass panel space-top">
+          <div class="panel-t">◆ THERAPIST SCHEDULES</div>
+          <div id="therapistList"></div>
+        </div>
+      </section>
+
+      <!-- C: Reports -->
+      <section class="view" id="view-reports">
+        <div class="kpis" id="summaryBoxes"></div>
+        <div class="grid2 no-top">
+          <div class="glass panel"><div class="panel-t">◆ REVENUE BY SERVICE</div><div id="revenueBars"></div></div>
+          <div class="glass panel"><div class="panel-t">◆ ROOM USAGE</div><div id="usageBars"></div></div>
+        </div>
+        <div class="glass panel space-top"><div class="panel-t">◆ ACTIVE THERAPIST SCHEDULES</div><div id="reportTherapists"></div></div>
+        <div class="glass panel scroll space-top">
+          <div class="panel-t">◆ APPOINTMENTS OF THE DAY</div>
+          <div id="reportTable"></div>
+          <div class="space-top"><button class="sbtn" id="printBtn">Print report</button></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- POP-UP: appointment details -->
+  <div class="modal" id="detailModal">
+    <div class="box wide">
+      <h2 id="detailTitle"></h2>
+      <div id="detailBody"></div>
+      <div class="actions">
+        <button class="btn sbtn danger" id="cancelBookingBtn">Cancel appointment</button>
+        <button class="btn brown" id="closeDetailBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+</div>
+<!-- ============ END OF ADMIN PAGE ============ -->
+
+<script src="script.js"></script>
+</body>
+</html>
